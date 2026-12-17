@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Secretos y sesiones
+.env
+cookies.pkl
+
+# Sistema y editor
+.DS_Store
+.vscode/
+.idea/
